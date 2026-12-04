@@ -1,0 +1,69 @@
+body{
+    background-color: rgba(0, 41, 38, 0.509);
+    color: white;
+
+}
+p{
+    font-size: 20px;
+    text-align: center;
+    color : white;
+}   
+h1{
+    text-align: center;
+    font-size: 50px;
+    color : white;
+    text-shadow: 2px 2px 4px #f80808;
+    text-shadow: -2px -2px 4px #0858f8;
+}
+a{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+}
+hr{
+    border: 1px solid white;
+    margin: 20px 0;
+}
+#box1{
+    width: 1200px;
+    height: 500px;
+    background-color: #333;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+a:hover{
+    color: #b4ffe4;
+    text-shadow: 2px 2px 4px #f80808;
+    text-shadow: -2px -2px 4px #0858f8;
+}
+a:visited{
+    color: #b4ffe4;
+    text-shadow: 2px 2px 4px #f80808;
+    text-shadow: -2px -2px 4px #0858f8;
+}
+button{
+    background-color: #3f615b;
+    color: rgb(246, 227, 165);
+    border: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+body {
+    background-image: url("images/Space img.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+#box2{
+    width: 120px;
+    height: 50px;
+    background-color: #2d2d2d;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    align-content: left;
+}
