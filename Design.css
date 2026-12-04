@@ -1,20 +1,8 @@
-body{
-    background-color: rgba(0, 41, 38, 0.509);
-    color: white;
-
-}
 p{
     font-size: 20px;
     text-align: center;
     color : white;
 }   
-h1{
-    text-align: center;
-    font-size: 50px;
-    color : white;
-    text-shadow: 2px 2px 4px #f80808;
-    text-shadow: -2px -2px 4px #0858f8;
-}
 a{
     color: white;
     font-size: 20px;
@@ -60,10 +48,30 @@ body {
 }
 #box2{
     width: 120px;
-    height: 50px;
-    background-color: #2d2d2d;
+    height: 250px;
+    background-color: #2c2b2b;
     margin: 20px auto;
     padding: 20px;
     border-radius: 10px;
-    align-content: left;
+}
+h1{
+    color: white;
+    text-align: center;
+    font-size: 400px;
+}
+#boxi{
+    width: 1200px;
+    height: 150px;
+    background-color: #000000;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+#boxf{
+    width: 1000px;
+    height: 75px;
+    background-color: #000000;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
 }
