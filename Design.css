@@ -47,8 +47,8 @@ body {
     background-position: center;
 }
 #box2{
-    width: 120px;
-    height: 250px;
+    width: 800px;
+    height: 330px;
     background-color: #2c2b2b;
     margin: 20px auto;
     padding: 20px;
@@ -68,9 +68,9 @@ h1{
     border-radius: 10px;
 }
 #boxf{
-    width: 1000px;
+    width: 800px;
     height: 75px;
-    background-color: #000000;
+    background-color: #484848;
     margin: 20px auto;
     padding: 20px;
     border-radius: 10px;
