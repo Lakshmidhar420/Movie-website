@@ -15,12 +15,49 @@ hr{
     margin: 20px 0;
 }
 #box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
     width: 1200px;
-    height: 500px;
-    background-color: #333;
+    min-height: 600px;
+    background-color: rgba(51, 51, 51, 0.7);
     margin: 20px auto;
-    padding: 20px;
+    padding: 40px;
     border-radius: 10px;
+}
+.small-box{
+    flex-direction: column;
+    background-color: #2c2b2b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 20px;
+}
+#boxLeft{
+    width: 300px;
+    min-height: 320px;
+}
+#boxMiddle{
+    width: 380px;
+    height: 400px;
+    min-height: 400px;
+}
+#boxRight{
+    width: 300px;
+    min-height: 320px;
+}
+#boxRight p{
+    font-size: 15px;
+}
+#boxLeft p{
+    font-size: 15px;
+}
+#boxMiddle p{
+    font-size: 15px;
 }
 a:hover{
     color: #b4ffe4;
@@ -41,23 +78,23 @@ button{
     cursor: pointer;
     border-radius: 5px;
 }
-body {
-    background-image: url("images/Space img.jpeg");
-    background-size: cover;
+html{
+    min-height: 100%;
+} 
+
+body{  
+    background-color: #000000;
+    background-image: 
+    linear-gradient(to bottom, #000 0, #000 300px, rgba(0,0,0,0) 650px, rgba(0,0,0,0) calc(100% - 350px), #000 100%),
+    url("images/Space img.jpeg");
+    background-size: 100% 100%, cover;
+    background-repeat: no-repeat;
     background-position: center;
-}
-#box2{
-    width: 800px;
-    height: 330px;
-    background-color: #2c2b2b;
-    margin: 20px auto;
-    padding: 20px;
-    border-radius: 10px;
+    font-family: 'Inter', sans-serif;
 }
 h1{
     color: white;
     text-align: center;
-    font-size: 400px;
 }
 #boxi{
     width: 1200px;
@@ -74,4 +111,9 @@ h1{
     margin: 20px auto;
     padding: 20px;
     border-radius: 10px;
+}
+.inline-link{
+    display: inline;
+    font-size: 15px;
+    text-decoration: underline;
 }
