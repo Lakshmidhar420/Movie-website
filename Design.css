@@ -238,3 +238,34 @@ nav a{
     font-size: 15px;
     padding: 0 20px;
 }
+#theories{
+    background-image:
+        linear-gradient(to bottom, #000 0, rgba(0,0,0,0) 300px, rgba(0,0,0,0) calc(100% - 300px), #000 100%),
+        url("images/Space img 3.jpg");
+    background-size: 100% 100%, cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 150px 0;
+}
+#theory-row{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 1200px;
+    margin: 0 auto;
+}
+.theory-box{
+    flex: 1;
+    min-height: 320px;
+}
+.theory-box h3{
+    color: #e8b86d;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    text-align: center;
+    margin: 0;
+}
+.theory-box p{
+    font-size: 15px;
+
+}
