@@ -4,12 +4,12 @@ hr{
     background: linear-gradient(to right, transparent, #f8c574, transparent);
     margin: 20px 0;
 }
+
 #box1{
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
     gap: 20px;
-
     width: 1200px;
     min-height: 600px;
     background-color: rgba(10, 14, 26, 0.75);
@@ -19,6 +19,7 @@ hr{
     padding: 40px;
     border-radius: 10px;
 }
+
 .small-box{
     flex-direction: column;
     background-color: rgba(25, 32, 52, 0.85);
@@ -31,23 +32,17 @@ hr{
     gap: 20px;
     transition: transform 0.3s, border-color 0.3s;
 }
+
 .small-box:hover{
     transform: translateY(-5px);
     border-color: #e8b86d;
 }
-#boxLeft{
-    width: 300px;
-    min-height: 320px;
-}
-#boxMiddle{
-    width: 380px;
-    height: 440px;
+
+#boxLeft, #boxMiddle, #boxRight{
+    flex: 1;
     min-height: 440px;
 }
-#boxRight{
-    width: 300px;
-    min-height: 320px;
-}
+
 p{
     font-size: 18px;
     font-weight: 300;
@@ -55,6 +50,7 @@ p{
     text-align: center;
     color: #e8e6e1;
 }
+
 a{
     color: #e8b86d;
     font-size: 18px;
@@ -63,6 +59,7 @@ a{
     text-align: center;
     transition: color 0.3s;
 }
+
 button{
     background-color: #e8b86d;
     color: #0a0e1a;
@@ -75,35 +72,36 @@ button{
     border-radius: 6px;
     transition: background-color 0.3s, transform 0.3s;
 }
+
 button:hover{
     background-color: #f5d49b;
     transform: scale(1.05);
 }
+
 a:hover{
     color: #f5d49b;
     text-shadow: 0 0 10px rgba(232, 184, 109, 0.6);
 }
+
 a:visited{
     color: #e8b86d;
 }
+
 html{
     min-height: 100%;
-} 
+    scroll-behavior: smooth;
+}
 
-body{  
+body{
     background-color: #000000;
-    background-image: 
-    linear-gradient(to bottom, #000 0, #000 300px, rgba(0,0,0,0) 650px, rgba(0,0,0,0) calc(100% - 350px), #000 100%),
-    url("images/Space img.jpeg");
-    background-size: 100% 100%, cover;
-    background-repeat: no-repeat;
-    background-position: center;
     font-family: 'Inter', sans-serif;
 }
+
 h1{
     color: white;
     text-align: center;
 }
+
 #boxi{
     width: 1200px;
     height: 150px;
@@ -112,6 +110,7 @@ h1{
     padding: 20px;
     border-radius: 10px;
 }
+
 #boxf{
     width: 800px;
     height: 75px;
@@ -121,20 +120,100 @@ h1{
     padding: 20px;
     border-radius: 10px;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
 }
+
 #boxf p{
     font-family: 'Cormorant Garamond', serif;
     font-size: 26px;
     font-style: italic;
     letter-spacing: 2px;
 }
+
 .inline-link{
     display: inline;
     font-size: 15px;
     text-decoration: underline;
 }
-#boxLeft p, #boxRight p{
+
+#boxLeft p, #boxMiddle p, #boxRight p{
     font-size: 15px;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    font-size: 16px;
+    color: #e8b86d;
+    letter-spacing: 2px;
+}
+
+#section1{
+    background-image:
+        linear-gradient(to bottom, #000 0, #000 350px, rgba(0,0,0,0) 650px, rgba(0,0,0,0) calc(100% - 250px), #000 100%),
+        url("images/Space img.jpeg");
+    background-size: 100% 100%, cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#about{
+    background-image:
+        linear-gradient(to bottom, #000 0, rgba(0,0,0,0) 300px, rgba(0,0,0,0) calc(100% - 300px), #000 100%),
+        url("images/Space img 2.jpg");
+    background-size: 100% 100%, cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 150px 0;
+}
+
+.section-title{
+    text-align: center;
+    color: #ffffff;
+    font-size: 48px;
+    margin: 0 0 40px;
+    letter-spacing: 6px;
+    font-family: 'Cormorant Garamond', serif;
+    text-transform: uppercase;
+}
+
+#cast{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.cast-card{
+    width: 300px;
+    background-color: rgba(25, 32, 52, 0.85);
+    border: 1px solid rgba(232, 184, 109, 0.2);
+    backdrop-filter: blur(6px);
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.cast-card img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.cast-card h2{
+    color: #e8b86d;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    text-align: center;
+    margin: 15px 0 5px;
+    padding: 0 20px;
+}
+
+.cast-card p{
+    font-size: 15px;
+    padding: 0 20px;
 }
