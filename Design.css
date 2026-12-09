@@ -91,7 +91,7 @@ button{
     letter-spacing: 1px;
   cursor: pointer;
      border-radius: 6px;
-    transition: all 0.3s, ease;
+    transition: all 0.3s ease;
     box-shadow: 0 0 0 rgba(232, 184, 109, 0);
 }
 
@@ -165,7 +165,7 @@ h1{
 }
 
 #boxLeft p, #boxMiddle p, #boxRight p{
-    font-size: 15px;
+    font-size: 16px;
 }
 
 nav{
@@ -251,7 +251,7 @@ nav a{
       background-size: 100% 100%, cover;
       background-position: center;
       background-repeat: no-repeat;
-    padding: 150px 0;
+    padding: 120px 0;
 }
 #theory-row{
   display: flex;
@@ -260,21 +260,26 @@ nav a{
    width: 1200px;
     margin: 0 auto;
     max-width: 100%;
+    align-items:center;
 }
 .theory-box{
      flex: 1;
-   min-height: 280px;
+   min-height: 400px;
+   padding : 40px 30px;
+   justify-content: center;
+
 }
 .theory-box h3{
    color: #e8b86d;
   font-family: 'Cormorant Garamond', serif;
-  font-size: 26px;
+  font-size: 30px;
  text-align: center;
     margin: 0;
 }
 .theory-box p{
-   font-size: 15px;
+   font-size: 17px;
     text-align: center;
+    line-height: 1.8;
 }
 #box1 h3{
     color: #e8b86d;
@@ -289,15 +294,15 @@ nav a{
 }
 .main-theory{
     flex:1.5;
-    min-height: 420px;
+    min-height: 480px;
     border-color:#e8b86d;
     background-color: rgba(29, 35, 57, 0.85)
 }
 .main-theory h3{
-    font-size: 34px;
+    font-size: 38px;
 }
 .main-theory p{
-    font-size: 17px;
+    font-size: 18px;
 }
 #box1 h3{
     min-height: 70px;
@@ -312,4 +317,8 @@ nav a{
     width: 1100px;
     min-height: 0;
     padding:30px;
+}
+#Theories, #about{
+    margin-top: -1px;
+
 }
