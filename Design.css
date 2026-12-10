@@ -322,3 +322,16 @@ nav a{
     margin-top: -1px;
 
 }
+#spoiler{
+    width: 700px;
+    max-width: 100%;
+    margin:0 auto 40px;
+    padding:12px 24px;
+    background-color: rgba(18,24,42,0.9);
+    border:1px dashed #e8b86d;
+    border-radius: 30px;
+}
+#spoiler p{
+    font-size: 19px;
+    font-style: italic;
+}
