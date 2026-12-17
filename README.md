@@ -1,5 +1,5 @@
 # Interstellar: Theories
-An fanpage with theories about Christopher Nolan's movie "Interstellar"
+A fanpage with theories about Christopher Nolan's movie- Interstellar
 # Features
 - single page scrolling with nav bar
 - 3 sections each with its own space themed background including gradients
@@ -8,7 +8,7 @@ An fanpage with theories about Christopher Nolan's movie "Interstellar"
 
 ## Built with 
 - HTML
-- CSS (Flexbox and transitions)
+- CSS
 - Google fonts and Tailwind CSS(Heading only)
  
 ## Project Structure
@@ -29,7 +29,7 @@ images/
 AI assistance of Claude was used for debugging HTML and CSS code,and help on fixing some spelling and syntax/layout errors I chose the topic, the theories , the images and the overall design, and I typed and assembled the code all by myself
 
 ## Disclaimer 
-This is an unofficial, fan made project created for educational purposes. It is not afilliated or connected with Paramount Pictures, Warner brothers etc.. or Christopher Nolan ,All images,film stills and charecter names belong to their respective owners.
+This is an unofficial, fan made project created for educational purposes onlyy.. It is not afilliated or connected with Paramount Pictures, Warner brothers etc.. or Christopher Nolan ,All images,film stills and charecter names belong to their respective owners.
 
 ## Credits
 The information from which the website was created was based on the movie "Interstellar"
